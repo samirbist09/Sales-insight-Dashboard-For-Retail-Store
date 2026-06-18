@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sales Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<h1>📊 Sales Insight Dashboard</h1>
+
+<div class="card">
+    <h2>Total Sales</h2>
+    <h3>₹ {{ total_sales }}</h3>
+</div>
+
+<h2> Category Sales</h2>
+<img src="{{ url_for('static', filename='chart1.png') }}">
+
+<h2> Monthly Sales</h2>
+<img src="{{ url_for('static', filename='chart2.png') }}">
+
+<h2> Gender Distribution </h2>
+<img src="{{ url_for('static', filename='chart3.png') }}">
+
+<h2> Age Distribution Of Customer </h2>
+<img src="{{ url_for('static', filename='chart4.png') }}">
+
+<h2> Order Value Distribution </h2>
+<img src="{{ url_for('static', filename='chart5.png') }}">
+
+<h2> Correlation Heatmap </h2>
+<img src="{{ url_for('static', filename='chart6.png') }}">
+
+</body>
+</html>
